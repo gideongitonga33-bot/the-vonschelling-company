@@ -57,3 +57,9 @@ Enquiries prepare email drafts with an explicit buyer send step. Automated deliv
 - [x] Create the Mizizi & Private Label page with $30 500g Kenya AA order module, shipping tiers, brew guide, wholesale and private label.
 - [x] Remove finished coffee from the Green Coffee Beans page and add cross-links, navigation and footer entries.
 - [ ] Card checkout with Stripe. Waiting on the owner's go-ahead to enable payments.
+
+## Single two-sided business card
+
+- [x] Create one card with the supplied VonSchelling logo on an ivory front and Mizizi logo on a forest-green back.
+- [x] Add requested executive details and website QR; change front tagline to International Trade & Partnerships.
+- [x] Verify both PDF sides, print dimensions, bleed and QR decoding; deliver in chat only.
