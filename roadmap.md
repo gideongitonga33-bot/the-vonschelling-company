@@ -63,3 +63,8 @@ Enquiries prepare email drafts with an explicit buyer send step. Automated deliv
 - [x] Create one card with the supplied VonSchelling logo on an ivory front and Mizizi logo on a forest-green back.
 - [x] Add requested executive details and website QR; change front tagline to International Trade & Partnerships.
 - [x] Verify both PDF sides, print dimensions, bleed and QR decoding; deliver in chat only.
+
+## Business card refinement (original artwork)
+
+- [x] Front: VonSchelling master emblem, gold rule and wordmark; EST. 1962 removed; tagline International Trade & Partnerships.
+- [x] Back: original Mizizi logo, divider, icons and botanical from the supplied card; new details and working QR; 3.5 x 2 in, 3 mm bleed, crop marks.
