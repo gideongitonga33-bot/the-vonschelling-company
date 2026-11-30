@@ -68,3 +68,9 @@ Enquiries prepare email drafts with an explicit buyer send step. Automated deliv
 
 - [x] Front: VonSchelling master emblem, gold rule and wordmark; EST. 1962 removed; tagline International Trade & Partnerships.
 - [x] Back: original Mizizi logo, divider, icons and botanical from the supplied card; new details and working QR; 3.5 x 2 in, 3 mm bleed, crop marks.
+
+## Business card white-back revision
+
+- [x] Preserve the approved front artwork, resize both sides to 85 x 55 mm, and replace only the reverse with white, green botanical artwork and green/gold details.
+- [x] Retain the existing executive details, phone and website QR; remove Mizizi and add Coffee, Meats, Chillies and Fruits at the bottom.
+- [x] Visually inspect both sides, verify trim/bleed and QR decoding, and deliver versioned print and trimmed PDFs in chat only.
