@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import img from "@/assets/meats.jpg";
+import img from "@/assets/meat-cold-room.jpg";
 import { BulletGrid, Note, PageHero, QuoteCTA, Section, SpecTable } from "@/components/site/Layout";
 import { seo } from "@/lib/seo";
 

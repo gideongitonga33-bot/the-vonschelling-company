@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 import hero from "@/assets/hero-fairview-coffee-fields.jpg";
 import chillies from "@/assets/chilies.jpg";
-import meats from "@/assets/meats.jpg";
+import meats from "@/assets/meat-cuts.jpg";
 import fruits from "@/assets/dried-fruits.jpg";
 import flagship from "@/assets/rustic-coffee-flat-lay.png";
 import port from "@/assets/port.jpg";
