@@ -74,3 +74,8 @@ Enquiries prepare email drafts with an explicit buyer send step. Automated deliv
 - [x] Preserve the approved front artwork, resize both sides to 85 x 55 mm, and replace only the reverse with white, green botanical artwork and green/gold details.
 - [x] Retain the existing executive details, phone and website QR; remove Mizizi and add Coffee, Meats, Chillies and Fruits at the bottom.
 - [x] Visually inspect both sides, verify trim/bleed and QR decoding, and deliver versioned print and trimmed PDFs in chat only.
+
+## Blue company stamp and seal
+
+- [x] Create the branded blue circular stamp and separate signature-line common seal as chat-only files.
+- [x] Verify both designs, transparent images and exact PDF dimensions before delivery.
